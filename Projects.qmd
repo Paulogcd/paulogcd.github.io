@@ -6,7 +6,7 @@ title: "My projects"
 Here is a list of some projects I began :
 \end{center}
 
-- [TwoWayFEWeights.jl (in progress)](/twowayfeweights.jl): A Julia package replicating the ERC Really Credible twowayfeweights R package.
+- [TwoWayFEWeights.jl (finished)](/TwoWayFEWeights.jl): A Julia package replicating the ERC Really Credible twowayfeweights R package.
 
 - [Replication package of Carleton et al., 2022, in Julia (finished)](/Replication_Carleton_et_al_2022.jl) : Together with [CHAMBON Lionel](https://lionelchambon.github.io/), we attempted to replicate the results of the article Carleton et al., 2022, Valuing the Global Mortality Consequences of Climate Change Accounting for Adaptation Costs and Benefits (the article is available [here](https://doi.org/10.1093/qje/qjac020)). 
 This was done for the "Development Economics" class, taught during the Semester 2025 Semester by [Clément Imbert](https://sites.google.com/site/clemimbert/) at Sciences Po. 
