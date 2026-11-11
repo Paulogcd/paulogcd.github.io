@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2025.2.16)  10 NOV 2026 21:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2025.2.16)  11 NOV 2026 21:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -732,51 +732,36 @@ Package hyperref Info: Link coloring ON on input line 106.
 \openout4 = `CV_fr.out'.
 
  (/usr/local/texlive/2024/texmf-dist/tex/latex/fontawesome5/ufontawesomebrands0.fd) (/usr/local/texlive/2024/texmf-dist/tex/latex/fontawesome5/ufontawesomefree1.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 133--134
-
- []
-
-
-Overfull \hbox (139.48685pt too wide) in alignment at lines 158--158
-[][] 
+Underfull \hbox (badness 1168) in paragraph at lines 138--138
+\OT1/cmr/m/n/12 Tronc com-mun en ma-cro^^Seconomie, mi-cro^^Seconomie et ^^Seconom^^Setrie (I{III) ; cours de
  []
 
 [1
 
-{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc}] [2]
-Underfull \hbox (badness 1242) in paragraph at lines 306--306
-\OT1/cmr/m/n/12 tra-duc-tion du pa-ckage ori-gi-nal, d^^Sevelopp^^Se
- []
-
-[3]
-Underfull \hbox (badness 10000) in paragraph at lines 326--329
-
- []
-
-[4] [5] (./CV_fr.aux)
+{/usr/local/texlive/2024/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{/usr/local/texlive/2024/texmf-dist/fonts/enc/dvips/fontawesome5/fa5free1.enc}] [2] (./CV_fr.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-02-20>
  ***********
 Package rerunfilecheck Info: File `CV_fr.out' has not changed.
-(rerunfilecheck)             Checksum: 423B93C534BC730B601570EB730CB34D;707.
+(rerunfilecheck)             Checksum: 446FE523676955C73AB03ED89A9DE673;685.
 Package logreq Info: Writing requests to 'CV_fr.run.xml'.
 \openout1 = `CV_fr.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 22263 strings out of 474116
- 402931 string characters out of 5743682
- 1946187 words of memory out of 5000000
- 44390 multiletter control sequences out of 15000+600000
+ 22262 strings out of 474116
+ 402977 string characters out of 5743682
+ 1947187 words of memory out of 5000000
+ 44392 multiletter control sequences out of 15000+600000
  562984 words of font info for 52 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 66i,11n,81p,1238b,1945s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 66i,11n,81p,1238b,1768s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2024/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2024/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on CV_fr.pdf (5 pages, 134174 bytes).
+Output written on CV_fr.pdf (2 pages, 133334 bytes).
 PDF statistics:
- 163 PDF objects out of 1000 (max. 8388607)
- 102 compressed objects within 2 object streams
- 12 named destinations out of 1000 (max. 500000)
+ 144 PDF objects out of 1000 (max. 8388607)
+ 93 compressed objects within 1 object stream
+ 9 named destinations out of 1000 (max. 500000)
  49 words of extra memory for PDF output out of 10000 (max. 10000000)
 

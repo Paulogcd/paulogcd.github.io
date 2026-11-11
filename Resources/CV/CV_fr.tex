@@ -106,147 +106,82 @@
 \begin{document}
 
 % non-numbered pages
-\pagestyle{empty} 
+\pagestyle{empty}
+\setlist[itemize]{nosep, leftmargin=*}
 
 %----------------------------------------------------------------------------------------
 %	TITLE
 %----------------------------------------------------------------------------------------
 
-% \begin{tabularx}{\linewidth}{ @{}X X@{} }
-% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
-% \raisebox{-0.05\height}\faGithub\ username \ | \
-% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
-% \end{tabularx}
-
 \begin{tabularx}{\linewidth}{@{} C @{}}
 \Huge{Paulo Gugelmo Cavalheiro Dias} \\[7.5pt]
 \href{https://github.com/Paulogcd}{\raisebox{-0.05\height}\faGithub\ Paulogcd} \ $|$ \ 
 \href{https://www.linkedin.com/in/paulo-gugelmo-cavalheiro-dias/}{\raisebox{-0.05\height}\faLinkedin\ LinkedIn} \ $|$ \ 
-\href{https://paulogcd.com}{\raisebox{-0.05\height}\faGlobe \ paulogcd.com} \ $|$ \ 
+\href{https://www.paulogcd.com}{\raisebox{-0.05\height}\faGlobe \ paulogcd.com} \ $|$ \ 
 \href{mailto:paulo.gugelmocavalheirodias@sciencespo.fr}{\raisebox{-0.05\height}\faEnvelope \ Email} \ 
 \end{tabularx}
 
-%----------------------------------------------------------------------------------------
-% EXPERIENCE SECTIONS
-%----------------------------------------------------------------------------------------
-
-\hfill \break
-
-%Experience
-\section{Expériences professionnelles}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Sciences Po - Assistant de recherche} & \hfill Octobre 2026 - Aujourd'hui \\
-\multicolumn{2}{@{}X@{}}{
-\begin{itemize}
-    \item Assistant de recherche auprès de Kerstin Holzheu.
-    \item Travaux théoriques en économétrie appliquée.
-    \item Rédaction de notes de recherche, développement de notebooks interactifs et réalisation de simulations pour explorer de nouvelles pistes de recherche.
-    \item Logiciel utilisé : Python.
-\end{itemize}
-} \\
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{University of Chicago, Journal of Political Economy - Chargé de réplication des données} & \hfill Octobre 2026 - Aujourd'hui \\
-\multicolumn{2}{@{}X@{}}{
-\begin{itemize}
-    \item Membre de l'équipe de réplication des données, sous la direction du responsable éditorial des données, Florian Oswald.
-    \item Vérification de la reproductibilité des codes informatiques accompagnant les articles acceptés pour publication dans le \textit{Journal of Political Economy}.
-\end{itemize}
-} \\
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Sciences Po - Assistant de recherche} & \hfill Septembre 2026 - Octobre 2026 \\
-\multicolumn{2}{@{}X@{}}{
-\begin{itemize}
-    \item Assistant de recherche auprès de Jeanne Commault.
-    \item Développement d'une implémentation en Julia d'un modèle macroéconomique structurel.
-    \item Rédaction de notes techniques, développement de notebooks interactifs et mise en place de pipelines automatisés de déploiement du modèle.
-    \item Logiciel utilisé : Julia.
-\end{itemize}
-} \\
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Global Impact Metrics - Consultant} & \hfill Novembre 2024 - Septembre 2026 \\
-\multicolumn{2}{@{}X@{}}{
-    \begin{itemize}
-    \item Analyse quantitative et gestion de bases de données de grande dimension.
-    \item Analyse statistique et mise en œuvre de flux de travail reproductibles.
-    \item Revues de littérature, synthèse des connaissances et analyse des politiques publiques.
-    \item Évaluation d'impact et analyses coûts-bénéfices.
-    \item Gestion et déploiement de services web internes.
-    \end{itemize}
-} \
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Centre de recherche Marc Bloch} & \hfill Avril 2023 - Août 2023 \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-    \begin{itemize}
-        \item Assistance à la recherche et revues de littérature.
-        \item Coordination d'événements académiques et soutien administratif.
-    \end{itemize}
-} \
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Chambre Franco-Allemande de Commerce et d'Industrie} & \hfill Septembre 2022 - Mars 2023 \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-\begin{itemize}
-    \item Analyse économique des entreprises.
-    \item Collecte, gestion et reporting de données commerciales.
-\end{itemize}
-}
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Mairie de Beauchamp} & \hfill Juillet 2022 – Septembre 2022 \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-\begin{itemize}
-    \item Analyse économique et évaluation des politiques publiques locales.
-    \item Collecte de données et production de rapports statistiques.
-\end{itemize}    
-}  \\
-\end{tabularx}
-
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{Sciences Po, Centre de Sociologie des Organisations (CSO)} & \hfill Juillet 2021 – Septembre 2021 \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-\begin{itemize}
-    \item Collecte de données via l'API Twitter avec R.
-    \item Traitement, gestion et préparation des données pour l'analyse empirique.
-    \item Visualisation de réseaux à l'aide du package igraph.
-\end{itemize}
-}  \\
-\end{tabularx}
+\medskip
+\textbf{Thèmes de recherche :} économie du climat, économie computationnelle, macroéconomie.
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION
 %----------------------------------------------------------------------------------------
 \section{Formation}
-\begin{tabularx}{\linewidth}{@{}l X@{}}	
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+2023 – 2025 & \textit{Master of Research in Economics}, \href{https://www.sciencespo.fr/en/}{Sciences Po}. \newline
+Tronc commun en macroéconomie, microéconomie et économétrie (I–III) ; cours de spécialisation en économie publique, du travail, financière et internationale. \newline
+\href{https://www.paulogcd.com/Master_Thesis/}{Mémoire de master} sous la direction de \href{https://www.jcommault.com}{Jeanne Commault} (membre du jury : \href{https://www.paul-bouscasse.com}{Paul Bouscasse}), distingué par le prix du \href{https://www.sciencespo.fr/ecole-recherche/en/academics/masters/master-economics/best-thesis/}{meilleur mémoire de master} (16,5/20). \\[4pt]
+2019 – 2023 & Double \textit{Bachelor} en sciences sociales et science politique, \href{https://www.sciencespo.fr/en/}{Sciences Po} et \href{https://www.fu-berlin.de/en/index.html}{Freie Universität Berlin} (mention Bien). \\[4pt]
+2019 – 2022 & Licence d'économie et gestion, \href{https://www.univ-lorraine.fr/en/}{Université de Lorraine} (mention Bien). \\[4pt]
+2019 & Baccalauréat et Abitur, \href{https://www.lyc-polyvalent-monod-enghien.fr/}{lycée Gustave Monod}, Enghien-les-Bains. \\
+\end{tabularx}
 
-2023 – 2025 & \textit{Master of Research in Economics} à \href{https://www.sciencespo.fr/en/}{Sciences Po} : \\ 
-& \begin{itemize}
-    \item Macroéconomie, microéconomie, économétrie - niveaux I, II, et III,
-    \item Programmation : gestion de projet, R, Julia, Python,
-    \item Économie financière, du travail, publique,
-    \item Commerce international, économie politique, du développement, et organisationnelle.
-\end{itemize} 
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE
+%----------------------------------------------------------------------------------------
+\section{Expérience de recherche}
 
-Mon mémoire de Master, sous la supervision de \href{https://www.jcommault.com}{Jeanne Commault} et avec \href{https://www.paul-bouscasse.com}{Paul Bouscasse} comme membre du jury, \href{https://www.sciencespo.fr/ecole-recherche/en/academics/masters/master-economics/best-thesis/}{a reçu la mention de "Best Master Thesis"} avec la note de 16,5/20.
-\\
+\textbf{Assistant de recherche de Kerstin Holzheu}, Sciences Po \hfill Octobre 2026 – Aujourd'hui
+\begin{itemize}
+    \item Travaux théoriques en économétrie appliquée, avec notes de recherche, notebooks interactifs et simulations en Python.
+\end{itemize}
+\medskip
 
-2019 – 2023 & Double \textit{Bachelor} en sciences sociales et science politique à \href{https://www.sciencespo.fr/en/}{Sciences Po} et à la \textit{\href{https://www.fu-berlin.de/en/index.html}{Freie Universität}} (mention Bien)\\
+\textbf{Chargé de réplication}, \textit{Journal of Political Economy} \hfill Octobre 2026 – Aujourd'hui
+\begin{itemize}
+    \item Vérification de la reproductibilité computationnelle des articles acceptés, au sein de l'équipe du \textit{Data Editor}, Florian Oswald.
+\end{itemize}
+\medskip
 
-2019 – 2022 & Licence en économie et gestion (mention Bien) à l'\href{https://www.univ-lorraine.fr/en/}{Université de Lorraine}\\
+\textbf{Assistant de recherche de Jeanne Commault}, Sciences Po \hfill Septembre 2026 – Octobre 2026
+\begin{itemize}
+    \item Implémentation en Julia d'un modèle macroéconomique structurel ; notes techniques, notebooks interactifs et pipelines de déploiement automatisés.
+\end{itemize}
+\medskip
 
-2019 & Baccalauréat au \href{https://www.lyc-polyvalent-monod-enghien.fr/}{lycée Gustave Monod, Enghien-les-Bains} \hfill \\
+\textbf{Consultant en économie}, Global Impact Metrics \hfill Novembre 2024 – Septembre 2026
+\begin{itemize}
+    \item Analyse statistique de bases de données de grande dimension avec des flux de travail reproductibles ; évaluation d'impact et analyses coûts-bénéfices.
+    \item Revues de littérature et synthèse des connaissances pour l'analyse des politiques publiques.
+\end{itemize}
+\medskip
 
-2019 & Abitur au \href{https://www.lyc-polyvalent-monod-enghien.fr/}{lycée Gustave Monod, Enghien-les-Bains} \hfill \\
+
+%----------------------------------------------------------------------------------------
+%	PROJECTS
+%----------------------------------------------------------------------------------------
+\section{Projets sélectionnés}
+
+\begin{tabularx}{\linewidth}{@{}X@{}}
+\href{https://www.paulogcd.com/TwoWayFEWeights.jl/dev/}{\textbf{TwoWayFEWeights.jl}} --
+Traduction en Julia du package R de l'équipe ERC REALLYCREDIBLE, calculant les poids associés aux régressions à effets fixes à deux dimensions et l'estimateur robuste de de Chaisemartin \& D'Haultfœuille (2020). \\[4pt]
+\href{https://www.paulogcd.com/Replication_Monge_et_al_2019.jl/dev/}{\textbf{Réplication de Monge-Naranjo et al. (2019)}} --
+Traduction en Julia du package de réplication Stata de \textit{Natural Resources and Global Misallocation} (\textit{AEJ: Macroeconomics}), pour le cours de \textit{Computational Economics} de Florian Oswald à Sciences Po. \\[4pt]
+\href{https://www.paulogcd.com/Master_Thesis/}{\textbf{Site web et package de réplication du mémoire}} --
+Visualisations interactives, notebooks reproductibles et package complet de réplication (Julia, Pluto.jl, Quarto, Plotly). \\[4pt]
+\href{https://www.paulogcd.com/portfolio_tutorial/}{\textbf{Tutoriel de portfolio de recherche}} --
+Guide (en anglais) permettant aux étudiants en recherche de créer un portfolio en ligne avec des flux de travail reproductibles (Git, GitHub, Quarto, GitHub Pages). \\
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
@@ -254,80 +189,27 @@ Mon mémoire de Master, sous la supervision de \href{https://www.jcommault.com}{
 %----------------------------------------------------------------------------------------
 \section{Compétences}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-Programmation 
-& Niveau avancé avec R en analyse de données :
-\begin{itemize}
-\item Collecte de données (rvest, httr),
-\item Analyse statistique (packages tydiverse, data.table, igraph pour l'analyse de réseau),
-\item Visualisation de données (ggplot2, rmarkdown, notions en Shiny).
-\end{itemize} \\
-& Niveau avancé avec Julia en traitement de données et modélisation économique : 
-\begin{itemize}
-\item Analyse statistique (calculs, production de table de régressions, etc...),
-\item Modélisation économique (modèle macroéconomique, simulations, résolution numérique d'équations transcendantales), 
-\item Intégration des résultats via Plotly et Quarto,
-\item Méthodes numériques (value-function iteration, policy-function iteration, évaluation algorithmique, méthodes de parallélisme e.g. multi-threading).
-\end{itemize}\\
-& Niveau élémentaire avec d'autres logiciels statistiques : Stata, MATLAB. \\
-& Niveau élémentaire en Python, SQL, et C. \\
-& \\
-Développement web &  
-\begin{itemize}
-    \item Gestion et déploiement de services et applications web avec Docker et Nginx.
-    \item Intégration et déploiement continus (GitLab CI/CD, GitHub Actions).
-    \item Expérience du framework Quarto (voir mon \href{https://www.paulogcd.com}{site internet}).
-\end{itemize} \\ 
-Autres & Maîtrise de la suite Microsoft Office. \\
-&  \LaTeX. \\
-& Connaissances basiques en shell et de l'architecture Unix. \\
-& Gestion de code et contrôle de version avec git.\\
-\end{tabularx}
-
-\section{Projets sélectionnés}
-
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-
-    \href{https://www.paulogcd.com/twowayfeweights.jl/dev/}{TwoWayFEWeights package in Julia} &
-    Package Julia permettant de calculer les poids associés aux coefficients d'une régression à effets fixes et l'estimateur proposé dans Chaisemartin \& D'Haultfœuille 2020.
-    Il s'agit d'une traduction du package original, développé en R par l'équipe de l'ERC REALLYCREDIBLE. \\
-
-    \href{https://www.paulogcd.com/Master_Thesis}{Site web et package de réplication du mémoire de master} &
-    Site compagnon développé autour d'un dépôt Git (et déployé avec GitHub pages) pour un mémoire de master à dominante computationnelle.
-    Réalisé avec Julia, Pluto.jl, Quarto et Plotly, il fournit des visualisations interactives, des notebooks reproductibles ainsi qu'un package complet de réplication des résultats. \\ \\
-
-    \href{https://www.paulogcd.com/Replication_Monge_et_al_2019.jl/dev/}{Réplication de Monge-Naranjo et al. (2019)} &
-    Projet collectif consistant à traduire en Julia le package de réplication Stata de l'article Natural Resources and Global Misallocation (American Economic Journal: Macroeconomics, 2019), dans le cadre du cours de Computational Economics de Florian Oswald à Sciences Po.
-    Le projet met l'accent sur la reproductibilité et l'utilisation de Julia en économie computationnelle. \\ \\
-
-    \href{https://www.paulogcd.com/portfolio_tutorial/}{Tutoriel de portfolio de recherche} &
-    Tutoriel (en anglais) présentant la création et la maintenance d'un portfolio de recherche en ligne à l'aide de VS Code, Git, GitHub, Quarto et GitHub Pages.
-    Conçu pour aider les étudiants en recherche à mettre en place des flux de travail reproductibles et à valoriser leurs travaux. \\ \\
-
+Julia & Avancé : modélisation et simulation économiques, méthodes numériques (\textit{value-} et \textit{policy-function iteration}, recherche de racines, calcul parallèle), analyse statistique, développement de packages. \\
+R & Avancé : collecte de données (rvest, httr), gestion et analyse statistique des données (tidyverse, data.table, igraph), visualisation (ggplot2, R Markdown, Shiny). \\
+Autres & Python, Stata, MATLAB, SQL (niveau intermédiaire/élémentaire) ; \LaTeX, Git, Quarto, CI/CD (GitHub Actions, GitLab), Docker, shell Unix. \\
 \end{tabularx}
 
 %----------------------------------------------------------------------------------------
 %	LANGUAGES
 %----------------------------------------------------------------------------------------
 \section{Langues}
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-Français &  \normalsize{Natif (C2)}\\
-Portugais &  \normalsize{Parlé (C2)}\\
-Allemand &  \normalsize{Niveau professionnel (C1)}\\  
-Anglais &  \normalsize{Niveau professionnel (C1) - TOEFL : 104/120}\\ 
-Espagnol & \normalsize{Niveau débutant (B1)}\\ 
-Italien & \normalsize{Niveau débutant (B1)}\\ 
-\end{tabularx}
+Français (langue maternelle), portugais (courant), allemand (C1), anglais (C1, TOEFL 104/120), espagnol (B1), italien (B1).
 
 %----------------------------------------------------------------------------------------
-%	Références
+%	REFERENCES
 %----------------------------------------------------------------------------------------
 \section{Références}
 
-\href{https://floswald.github.io}{Prof. Florian Oswald} - florian.oswald@gmail.com \\
-\href{https://www.jcommault.com}{Prof. Jeanne Commault} - jeanne.commault@sciencespo.fr \\
-\href{https://www.paul-bouscasse.com}{Prof. Paul Bouscasse} - paul.bouscasse@sciencespo.fr \\
+\href{https://floswald.github.io}{Prof. Florian Oswald} -- florian.oswald@gmail.com \\
+\href{https://www.jcommault.com}{Prof. Jeanne Commault} -- jeanne.commault@sciencespo.fr \\
+\href{https://www.paul-bouscasse.com}{Prof. Paul Bouscasse} -- paul.bouscasse@sciencespo.fr
 
 \vfill
-\center{\footnotesize Dernière mise à jour: \selectlanguage{french}\today}
+\begin{center}\footnotesize Dernière mise à jour : \today\end{center}
 
 \end{document}
