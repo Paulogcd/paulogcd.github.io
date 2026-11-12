@@ -5,7 +5,7 @@ project:
   - CNAME
 
 website:
-  site-url: https://paulogcd.com
+  site-url: https://www.paulogcd.com
   page-footer: "[![](https://img.shields.io/badge/License-CC%20BY--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nd/4.0/) Paulo Gugelmo Cavalheiro Dias" 
   navbar:
     title: false

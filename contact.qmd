@@ -4,12 +4,12 @@ about:
   template: jolla
   links:
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/Paulogcd 
-    - icon: linkeding
+    - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/paulo-gugelmo-cavalheiro-dias/
 ---
 
 Feel free to contact me if you wish! 
-You can contact me via my academic mail adress : paulo.gugelmocavalheirodias, followed by "@sciencespo.fr", you can also contact me [per LinkedIn](https://www.linkedin.com/in/paulo-gugelmo-cavalheiro-dias/). 
+You can contact me via my academic email address: paulo.gugelmocavalheirodias, followed by "@sciencespo.fr", you can also contact me [via LinkedIn](https://www.linkedin.com/in/paulo-gugelmo-cavalheiro-dias/). 
