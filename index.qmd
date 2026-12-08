@@ -14,7 +14,7 @@ about:
 
 Hello! I am currently working as a research assistant at Sciences Po, in Paris.
 
-I hold a Research Master's degree in Economics from Sciences Po, and worked one year in economic consulting at [GIM](https://www.linkedin.com/company/global-impact-metrics/).
+I hold a Research Master's degree in Economics from [Sciences Po](https://www.sciencespo.fr/department-economics/), and worked one year in economic consulting at [GIM](https://www.linkedin.com/company/global-impact-metrics/).
 
 My research interests lie primarily in climate and computational economics, and I intend to pursue an academic career in these fields.
 This website serves as a platform to present my work, technical skills, and personal projects. New material is added regularly.
